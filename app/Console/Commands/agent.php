@@ -49,7 +49,7 @@ class Agent extends Command
         // );
 
         // Access the list of steps during the execution
-        foreach ($response->getSteps() as $message) {
+        /*foreach ($response->getSteps() as $message) {
             echo '- '.$message::class."\n";
         }
 
@@ -60,7 +60,7 @@ class Agent extends Command
 
         // get the array of text content blocks
         $blocks = $message->getTextBlocks();
-        echo json_encode($blocks);
+        echo json_encode($blocks);*/
 
         // The final answer
         echo $response->getMessage()->getContent();
