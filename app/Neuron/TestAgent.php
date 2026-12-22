@@ -21,7 +21,7 @@ class TestAgent extends Agent
         // https://docs.neuron-ai.dev/providers/ai-provider
         return new Gemini(
             key: env('GEMINI_API_KEY'),
-            model: env('GEMINI_MODEL'),
+            model: env('GEMINI_MODEL'), // gemini-3.8-flash | gemini-3.5-flash-lite
         );
     }
 
