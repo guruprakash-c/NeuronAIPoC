@@ -43,6 +43,7 @@ class Agent extends Command
         $threadId = uniqid();
         $response = TestAgent::make()
             ->setThreadId('.$threadId.')
+            ->toolMaxRuns(3)
             ->chat($message);
         // ->toolErrorHandler(
         //     fn (Throwable $e, ToolInterface $tool): string => "Error: {$e->getMessage()}"
